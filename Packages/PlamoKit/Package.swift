@@ -9,7 +9,7 @@ let package = Package(
         .executable(name: "plamo-cli", targets: ["plamo-cli"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/ml-explore/mlx-swift", exact: "0.32.3")
+        .package(url: "https://github.com/ml-explore/mlx-swift", exact: "0.33.0")
     ],
     targets: [
         .target(
